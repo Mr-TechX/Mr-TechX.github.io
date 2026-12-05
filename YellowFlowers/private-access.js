@@ -8,7 +8,7 @@ function revealPrivatePage() {
   privateContent.hidden = false;
   vipModal.classList.remove('is-open');
   vipModal.setAttribute('aria-hidden', 'true');
-  document.title = 'Para Mariana';
+  document.title = 'Para Angie';
   const bouquetScript = document.createElement('script');
   bouquetScript.src = 'code.js';
   document.body.append(bouquetScript);
@@ -19,7 +19,7 @@ vipPassword.focus();
 
 vipForm.addEventListener('submit', (event) => {
   event.preventDefault();
-  if (vipPassword.value === '5js0qxuh') {
+  if (vipPassword.value === '5js0qxuH#') {
     revealPrivatePage();
   } else {
     loginError.textContent = 'La contraseña no es correcta.';
